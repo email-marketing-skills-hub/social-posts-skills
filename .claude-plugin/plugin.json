@@ -1,0 +1,33 @@
+{
+  "name": "automations-social-posts-skills",
+  "displayName": "Social Posts Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "15 platform-neutral Agent Skills for organic social post briefs, hooks, copy variants, carousel storyboards, short-video captions, threads, repurposing, calendars, accessibility, community drafts, UGC rights, analytics, experiments, link and CTA review, and editorial approval. Instruction-only; no built-in network client or telemetry.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/social-posts-skills",
+  "license": "MIT",
+  "keywords": [
+    "social-posts",
+    "social-media",
+    "organic-social",
+    "social-media-marketing",
+    "content-creation",
+    "copywriting",
+    "content-calendar",
+    "carousel",
+    "short-form-video",
+    "content-strategy",
+    "accessibility",
+    "community-management",
+    "social-analytics",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "automations-app"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
